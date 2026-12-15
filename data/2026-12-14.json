@@ -1,0 +1,1050 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-14",
+  "sealed": true,
+  "generated_at": "2026-12-15T00:19:40.362Z",
+  "as_of_note": "Values are cumulative as of generated_at. snapshot_date is the day this file seals, not a per-day delta. Per-day figures are in data.crawl_first_seen.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "cite_as": "WebMCP Shield, \"WebMCP Exposure Census\", 2026-12-14. https://webmcpshield.com/data/2026-12-14.json",
+  "canonical_url": "https://webmcpshield.com/data/2026-12-14.json",
+  "method": {
+    "tools_invoked": false,
+    "tools_invoked_note": "We read what sites and servers declare. We never invoke a tool.",
+    "capability_inference": "Capability is inferred from tool names and descriptions. We have not yet published an accuracy measurement for this inference. Treat these as measured indicators, not audits.",
+    "robots_txt": "We honour robots.txt. Sites that disallow us are excluded and counted separately.",
+    "daily_series": "crawl_first_seen counts when our crawler first observed a site, not when the site implemented WebMCP. This is crawl progress, not adoption growth.",
+    "adoption_growth": "Not published. Measuring adoption growth requires a frozen cohort re-scanned on a fixed schedule. We do not have enough history yet.",
+    "collection_gaps": "Days when collection failed are marked status=\"collection_gap\". We do not backfill them and we do not merge them into adjacent days.",
+    "anonymization": "Individual sites are not named. Findings are published as anonymized identifiers and aggregates.",
+    "methodology_url": "https://webmcpshield.com/#methodology"
+  },
+  "data": {
+    "updated_at": "2026-12-15T00:19:40.362Z",
+    "observing_since": "2026-08-10T12:34:14.963Z",
+    "stats": {
+      "domains_monitored": 10692413,
+      "domains_crawled": 10692360,
+      "domains_not_yet_crawled": 53,
+      "domains_monitored_note": "domains_monitored is the size of our crawl list, not the number of domains fetched. Use domains_crawled for statements about what we have actually looked at.",
+      "sites_analyzed": 288089,
+      "webmcp_detected": 188776,
+      "webmcp_detected_ever": 188776,
+      "webmcp_detected_latest_scan": 187554,
+      "not_observed_on_latest_scan": 1222,
+      "not_observed_note": "Detected on an earlier scan but not observed on the most recent one. This is not a removal: transient failures are common, and we only treat a site as having removed WebMCP after three consecutive misses.",
+      "high_risk_sites": 59,
+      "tools_analyzed": 26756164,
+      "distinct_tools": 2696427,
+      "distinct_tool_names": 28355,
+      "tools_analyzed_note": "tools_analyzed counts tool observations across all snapshots, not distinct tools: the same tool on the same site is counted once per scan. Use distinct_tools for unique (site, tool) pairs and distinct_tool_names for unique names.",
+      "alerts_30d": 11640,
+      "alerts_30d_sites": 3519,
+      "alerts_counted_since": "2026-08-30T06:07:13.445Z",
+      "alerts_excluded_not_attributable": 0,
+      "alerts_30d_note": "Counts only risk increases attributable to the site, not to changes in our own scoring rules: a risk_increased event is counted only when the two snapshots compared were scored by the same scorer version. Events recorded before alerts_counted_since carry no version stamp and are excluded (alerts_excluded_not_attributable). The 30-day window is therefore only fully covered once alerts_counted_since is more than 30 days old."
+    },
+    "adoption_breakdown": {
+      "detected": 187554,
+      "template_sites": 176779,
+      "custom_sites": 10775,
+      "custom_implementations": 8934,
+      "largest_template_sites": 157554,
+      "templates": [
+        {
+          "vendor": "Shopify",
+          "vendor_doc_url": "https://shopify.dev/docs/api/web-mcp",
+          "note": "Documented platform feature, not a vulnerability. Individual merchants did not opt in to it one by one.",
+          "tool_names": [
+            "ask_business",
+            "browse_store",
+            "cancel_cart",
+            "create_cart",
+            "get_cart",
+            "get_product",
+            "get_ucp_profile",
+            "manage_orders",
+            "proceed_to_checkout",
+            "search_catalog",
+            "show_variant",
+            "update_cart"
+          ],
+          "sites": 157554
+        },
+        {
+          "vendor": "Shopify",
+          "vendor_doc_url": "https://shopify.dev/docs/api/web-mcp",
+          "note": "Documented platform feature, not a vulnerability. Individual merchants did not opt in to it one by one.",
+          "tool_names": [
+            "add_to_cart",
+            "browse_store",
+            "cancel_cart",
+            "get_cart",
+            "get_product",
+            "get_ucp_profile",
+            "manage_orders",
+            "proceed_to_checkout",
+            "search_catalog",
+            "search_shop_policies_and_faqs",
+            "show_variant",
+            "update_cart_lines"
+          ],
+          "sites": 7216
+        },
+        {
+          "vendor": "Shopify",
+          "vendor_doc_url": "https://shopify.dev/docs/api/web-mcp",
+          "note": "Documented platform feature, not a vulnerability. Individual merchants did not opt in to it one by one.",
+          "tool_names": [
+            "browse_store",
+            "cancel_cart",
+            "get_cart",
+            "get_product",
+            "manage_orders",
+            "proceed_to_checkout",
+            "search_catalog",
+            "search_shop_policies_and_faqs",
+            "show_variant",
+            "update_cart"
+          ],
+          "sites": 3714
+        },
+        {
+          "vendor": "Shopify",
+          "vendor_doc_url": "https://shopify.dev/docs/api/web-mcp",
+          "note": "Documented platform feature, not a vulnerability. Individual merchants did not opt in to it one by one.",
+          "tool_names": [
+            "add_to_cart",
+            "browse_store",
+            "cancel_cart",
+            "get_cart",
+            "get_product",
+            "manage_orders",
+            "proceed_to_checkout",
+            "search_catalog",
+            "search_shop_policies_and_faqs",
+            "show_variant",
+            "update_cart_lines"
+          ],
+          "sites": 3374
+        },
+        {
+          "vendor": "Cloudflare",
+          "vendor_doc_url": "https://blog.cloudflare.com/webmcp/",
+          "note": "Injected at the edge by Cloudflare when a site enables the WebMCP toggle (developer preview, 2026-08-06). No change at the origin is required. Documented platform feature, not a vulnerability.",
+          "tool_names": [
+            "inspect_image_c2pa",
+            "scan_images_c2pa"
+          ],
+          "sites": 2308
+        },
+        {
+          "tool_names": [
+            "get_site_structure",
+            "query_business_info",
+            "read_page_content",
+            "search_site_content"
+          ],
+          "sites": 669
+        },
+        {
+          "tool_names": [
+            "ask_business",
+            "browse_store",
+            "cancel_cart",
+            "create_cart",
+            "describe_loyalty_program",
+            "get_cart",
+            "get_product",
+            "get_ucp_profile",
+            "manage_orders",
+            "proceed_to_checkout",
+            "search_catalog",
+            "show_variant",
+            "update_cart"
+          ],
+          "sites": 651
+        },
+        {
+          "tool_names": [
+            "cancel_cart",
+            "get_cart",
+            "get_product",
+            "search_catalog",
+            "show_variant",
+            "update_cart"
+          ],
+          "sites": 453
+        },
+        {
+          "tool_names": [
+            "add_item_to_cart",
+            "create_checkout_url",
+            "get_product_details",
+            "inspect_image_c2pa",
+            "remove_item_from_cart",
+            "scan_images_c2pa",
+            "search_products",
+            "update_cart_item"
+          ],
+          "sites": 211
+        },
+        {
+          "tool_names": [
+            "open_live_room"
+          ],
+          "sites": 151
+        },
+        {
+          "tool_names": [
+            "get-channels",
+            "get-contact",
+            "get-faq",
+            "get-install-guide",
+            "get-pricing",
+            "get-recent-purchases",
+            "get-trial-form"
+          ],
+          "sites": 126
+        },
+        {
+          "tool_names": [
+            "fetch_as_markdown",
+            "search_site"
+          ],
+          "sites": 112
+        },
+        {
+          "vendor": "Shopify",
+          "vendor_doc_url": "https://shopify.dev/docs/api/web-mcp",
+          "note": "Documented platform feature, not a vulnerability. Individual merchants did not opt in to it one by one.",
+          "tool_names": [
+            "add_to_cart",
+            "ask_business",
+            "browse_store",
+            "cancel_cart",
+            "get_cart",
+            "get_product",
+            "get_ucp_profile",
+            "manage_orders",
+            "proceed_to_checkout",
+            "search_catalog",
+            "show_variant",
+            "update_cart_lines"
+          ],
+          "sites": 87
+        },
+        {
+          "tool_names": [
+            "ask_business",
+            "browse_store",
+            "cancel_cart",
+            "create_cart",
+            "get_cart",
+            "get_product",
+            "get_ucp_profile",
+            "manage_orders",
+            "proceed_to_checkout",
+            "rep_ask_store_expert",
+            "search_catalog",
+            "show_variant",
+            "update_cart"
+          ],
+          "sites": 85
+        },
+        {
+          "tool_names": [
+            "get_current_page_markdown",
+            "list_agent_ready_resources"
+          ],
+          "sites": 68
+        }
+      ],
+      "templates_omitted": 0
+    },
+    "findings_total": 5765,
+    "findings_shown": 20,
+    "findings_truncated": true,
+    "findings_denominator": 10775,
+    "findings_note": "Findings are independent implementations where a scoring rule fired, out of all independent implementations. Copies of a vendor-distributed template are collapsed into template_derived_observation instead of being listed one by one. Most findings are unverifiable_execute, which records that we could not read the implementation — not that we found something dangerous.",
+    "template_derived_observation": {
+      "vendor": "Shopify",
+      "vendor_doc_url": "https://shopify.dev/docs/api/web-mcp",
+      "sites": 157554,
+      "sites_with_a_scoring_signal": 12,
+      "implementation_analysed": true,
+      "tool_names": [
+        "ask_business",
+        "browse_store",
+        "cancel_cart",
+        "create_cart",
+        "get_cart",
+        "get_product",
+        "get_ucp_profile",
+        "manage_orders",
+        "proceed_to_checkout",
+        "search_catalog",
+        "show_variant",
+        "update_cart"
+      ],
+      "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 157,554 times. This is a documented platform feature, not a vulnerability. We fetched and analysed the distributed bundle, so these copies carry no unverified-implementation signal. 12 of these sites still show a scoring signal."
+    },
+    "template_derived_observations": [
+      {
+        "vendor": "Shopify",
+        "vendor_doc_url": "https://shopify.dev/docs/api/web-mcp",
+        "sites": 157554,
+        "sites_with_a_scoring_signal": 12,
+        "implementation_analysed": true,
+        "tool_names": [
+          "ask_business",
+          "browse_store",
+          "cancel_cart",
+          "create_cart",
+          "get_cart",
+          "get_product",
+          "get_ucp_profile",
+          "manage_orders",
+          "proceed_to_checkout",
+          "search_catalog",
+          "show_variant",
+          "update_cart"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 157,554 times. This is a documented platform feature, not a vulnerability. We fetched and analysed the distributed bundle, so these copies carry no unverified-implementation signal. 12 of these sites still show a scoring signal."
+      },
+      {
+        "vendor": "Shopify",
+        "vendor_doc_url": "https://shopify.dev/docs/api/web-mcp",
+        "sites": 7216,
+        "sites_with_a_scoring_signal": 0,
+        "implementation_analysed": true,
+        "tool_names": [
+          "add_to_cart",
+          "browse_store",
+          "cancel_cart",
+          "get_cart",
+          "get_product",
+          "get_ucp_profile",
+          "manage_orders",
+          "proceed_to_checkout",
+          "search_catalog",
+          "search_shop_policies_and_faqs",
+          "show_variant",
+          "update_cart_lines"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 7,216 times. This is a documented platform feature, not a vulnerability. We fetched and analysed the distributed bundle, so these copies carry no unverified-implementation signal."
+      },
+      {
+        "vendor": "Shopify",
+        "vendor_doc_url": "https://shopify.dev/docs/api/web-mcp",
+        "sites": 3714,
+        "sites_with_a_scoring_signal": 31,
+        "implementation_analysed": true,
+        "tool_names": [
+          "browse_store",
+          "cancel_cart",
+          "get_cart",
+          "get_product",
+          "manage_orders",
+          "proceed_to_checkout",
+          "search_catalog",
+          "search_shop_policies_and_faqs",
+          "show_variant",
+          "update_cart"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 3,714 times. This is a documented platform feature, not a vulnerability. We fetched and analysed the distributed bundle, so these copies carry no unverified-implementation signal. 31 of these sites still show a scoring signal."
+      },
+      {
+        "vendor": "Shopify",
+        "vendor_doc_url": "https://shopify.dev/docs/api/web-mcp",
+        "sites": 3374,
+        "sites_with_a_scoring_signal": 1,
+        "implementation_analysed": true,
+        "tool_names": [
+          "add_to_cart",
+          "browse_store",
+          "cancel_cart",
+          "get_cart",
+          "get_product",
+          "manage_orders",
+          "proceed_to_checkout",
+          "search_catalog",
+          "search_shop_policies_and_faqs",
+          "show_variant",
+          "update_cart_lines"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 3,374 times. This is a documented platform feature, not a vulnerability. We fetched and analysed the distributed bundle, so these copies carry no unverified-implementation signal. 1 of these sites still show a scoring signal."
+      },
+      {
+        "vendor": "Cloudflare",
+        "vendor_doc_url": "https://blog.cloudflare.com/webmcp/",
+        "sites": 2308,
+        "sites_with_a_scoring_signal": 2248,
+        "implementation_analysed": false,
+        "tool_names": [
+          "inspect_image_c2pa",
+          "scan_images_c2pa"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 2,308 times. This is a documented platform feature, not a vulnerability. We have not yet analysed this vendor's bundle, so 2,248 of these sites still carry unverifiable_execute — that records what we have not verified, not something we found."
+      },
+      {
+        "vendor": null,
+        "vendor_doc_url": null,
+        "sites": 669,
+        "sites_with_a_scoring_signal": 669,
+        "implementation_analysed": false,
+        "tool_names": [
+          "get_site_structure",
+          "query_business_info",
+          "read_page_content",
+          "search_site_content"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 669 times. This is a documented platform feature, not a vulnerability. We have not yet analysed this vendor's bundle, so 669 of these sites still carry unverifiable_execute — that records what we have not verified, not something we found."
+      },
+      {
+        "vendor": null,
+        "vendor_doc_url": null,
+        "sites": 651,
+        "sites_with_a_scoring_signal": 651,
+        "implementation_analysed": false,
+        "tool_names": [
+          "ask_business",
+          "browse_store",
+          "cancel_cart",
+          "create_cart",
+          "describe_loyalty_program",
+          "get_cart",
+          "get_product",
+          "get_ucp_profile",
+          "manage_orders",
+          "proceed_to_checkout",
+          "search_catalog",
+          "show_variant",
+          "update_cart"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 651 times. This is a documented platform feature, not a vulnerability. We have not yet analysed this vendor's bundle, so 651 of these sites still carry unverifiable_execute — that records what we have not verified, not something we found."
+      },
+      {
+        "vendor": null,
+        "vendor_doc_url": null,
+        "sites": 453,
+        "sites_with_a_scoring_signal": 453,
+        "implementation_analysed": false,
+        "tool_names": [
+          "cancel_cart",
+          "get_cart",
+          "get_product",
+          "search_catalog",
+          "show_variant",
+          "update_cart"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 453 times. This is a documented platform feature, not a vulnerability. We have not yet analysed this vendor's bundle, so 453 of these sites still carry unverifiable_execute — that records what we have not verified, not something we found."
+      },
+      {
+        "vendor": null,
+        "vendor_doc_url": null,
+        "sites": 211,
+        "sites_with_a_scoring_signal": 210,
+        "implementation_analysed": false,
+        "tool_names": [
+          "add_item_to_cart",
+          "create_checkout_url",
+          "get_product_details",
+          "inspect_image_c2pa",
+          "remove_item_from_cart",
+          "scan_images_c2pa",
+          "search_products",
+          "update_cart_item"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 211 times. This is a documented platform feature, not a vulnerability. We have not yet analysed this vendor's bundle, so 210 of these sites still carry unverifiable_execute — that records what we have not verified, not something we found."
+      },
+      {
+        "vendor": null,
+        "vendor_doc_url": null,
+        "sites": 151,
+        "sites_with_a_scoring_signal": 0,
+        "implementation_analysed": false,
+        "tool_names": [
+          "open_live_room"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 151 times. This is a documented platform feature, not a vulnerability. We have not yet analysed this vendor's bundle, so 0 of these sites still carry unverifiable_execute — that records what we have not verified, not something we found."
+      },
+      {
+        "vendor": null,
+        "vendor_doc_url": null,
+        "sites": 126,
+        "sites_with_a_scoring_signal": 126,
+        "implementation_analysed": false,
+        "tool_names": [
+          "get-channels",
+          "get-contact",
+          "get-faq",
+          "get-install-guide",
+          "get-pricing",
+          "get-recent-purchases",
+          "get-trial-form"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 126 times. This is a documented platform feature, not a vulnerability. We have not yet analysed this vendor's bundle, so 126 of these sites still carry unverifiable_execute — that records what we have not verified, not something we found."
+      },
+      {
+        "vendor": null,
+        "vendor_doc_url": null,
+        "sites": 112,
+        "sites_with_a_scoring_signal": 0,
+        "implementation_analysed": false,
+        "tool_names": [
+          "fetch_as_markdown",
+          "search_site"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 112 times. This is a documented platform feature, not a vulnerability. We have not yet analysed this vendor's bundle, so 0 of these sites still carry unverifiable_execute — that records what we have not verified, not something we found."
+      },
+      {
+        "vendor": "Shopify",
+        "vendor_doc_url": "https://shopify.dev/docs/api/web-mcp",
+        "sites": 87,
+        "sites_with_a_scoring_signal": 0,
+        "implementation_analysed": true,
+        "tool_names": [
+          "add_to_cart",
+          "ask_business",
+          "browse_store",
+          "cancel_cart",
+          "get_cart",
+          "get_product",
+          "get_ucp_profile",
+          "manage_orders",
+          "proceed_to_checkout",
+          "search_catalog",
+          "show_variant",
+          "update_cart_lines"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 87 times. This is a documented platform feature, not a vulnerability. We fetched and analysed the distributed bundle, so these copies carry no unverified-implementation signal."
+      },
+      {
+        "vendor": null,
+        "vendor_doc_url": null,
+        "sites": 85,
+        "sites_with_a_scoring_signal": 85,
+        "implementation_analysed": false,
+        "tool_names": [
+          "ask_business",
+          "browse_store",
+          "cancel_cart",
+          "create_cart",
+          "get_cart",
+          "get_product",
+          "get_ucp_profile",
+          "manage_orders",
+          "proceed_to_checkout",
+          "rep_ask_store_expert",
+          "search_catalog",
+          "show_variant",
+          "update_cart"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 85 times. This is a documented platform feature, not a vulnerability. We have not yet analysed this vendor's bundle, so 85 of these sites still carry unverifiable_execute — that records what we have not verified, not something we found."
+      },
+      {
+        "vendor": null,
+        "vendor_doc_url": null,
+        "sites": 68,
+        "sites_with_a_scoring_signal": 11,
+        "implementation_analysed": false,
+        "tool_names": [
+          "get_current_page_markdown",
+          "list_agent_ready_resources"
+        ],
+        "note": "One implementation, distributed by the vendor. The same rules fire on every copy, so we count it once rather than listing it 68 times. This is a documented platform feature, not a vulnerability. We have not yet analysed this vendor's bundle, so 11 of these sites still carry unverifiable_execute — that records what we have not verified, not something we found."
+      }
+    ],
+    "scored_sites": {
+      "detected_latest_scan": 187554,
+      "with_a_scoring_signal": 10262,
+      "independent": 5765,
+      "template_derived": 4497
+    },
+    "crawl_first_seen": {
+      "metric": "crawl_first_seen",
+      "disclaimer": "Counts when our crawler first observed a site, not when the site implemented WebMCP. This is crawl progress, not adoption growth.",
+      "series": [
+        {
+          "date": "2026-11-15",
+          "vendor_distributed": 1488,
+          "independent": 129,
+          "total": 1617
+        },
+        {
+          "date": "2026-11-16",
+          "vendor_distributed": 1405,
+          "independent": 86,
+          "total": 1491
+        },
+        {
+          "date": "2026-11-17",
+          "vendor_distributed": 1410,
+          "independent": 97,
+          "total": 1507
+        },
+        {
+          "date": "2026-11-18",
+          "vendor_distributed": 1215,
+          "independent": 93,
+          "total": 1308
+        },
+        {
+          "date": "2026-11-19",
+          "vendor_distributed": 1172,
+          "independent": 76,
+          "total": 1248
+        },
+        {
+          "date": "2026-11-20",
+          "vendor_distributed": 1347,
+          "independent": 81,
+          "total": 1428
+        },
+        {
+          "date": "2026-11-21",
+          "vendor_distributed": 1920,
+          "independent": 122,
+          "total": 2042
+        },
+        {
+          "date": "2026-11-22",
+          "vendor_distributed": 761,
+          "independent": 64,
+          "total": 825
+        },
+        {
+          "date": "2026-11-23",
+          "vendor_distributed": 1045,
+          "independent": 64,
+          "total": 1109
+        },
+        {
+          "date": "2026-11-24",
+          "vendor_distributed": 1011,
+          "independent": 41,
+          "total": 1052
+        },
+        {
+          "date": "2026-11-25",
+          "vendor_distributed": 1343,
+          "independent": 118,
+          "total": 1461
+        },
+        {
+          "date": "2026-11-26",
+          "vendor_distributed": 1627,
+          "independent": 135,
+          "total": 1762
+        },
+        {
+          "date": "2026-11-27",
+          "vendor_distributed": 1058,
+          "independent": 66,
+          "total": 1124
+        },
+        {
+          "date": "2026-11-28",
+          "vendor_distributed": 1187,
+          "independent": 88,
+          "total": 1275
+        },
+        {
+          "date": "2026-11-29",
+          "vendor_distributed": 1210,
+          "independent": 87,
+          "total": 1297
+        },
+        {
+          "date": "2026-11-30",
+          "vendor_distributed": 692,
+          "independent": 60,
+          "total": 752
+        },
+        {
+          "date": "2026-12-01",
+          "vendor_distributed": 1528,
+          "independent": 83,
+          "total": 1611
+        },
+        {
+          "date": "2026-12-02",
+          "vendor_distributed": 1532,
+          "independent": 112,
+          "total": 1644
+        },
+        {
+          "date": "2026-12-03",
+          "vendor_distributed": 1442,
+          "independent": 91,
+          "total": 1533
+        },
+        {
+          "date": "2026-12-04",
+          "vendor_distributed": 1388,
+          "independent": 98,
+          "total": 1486
+        },
+        {
+          "date": "2026-12-05",
+          "vendor_distributed": 1495,
+          "independent": 113,
+          "total": 1608
+        },
+        {
+          "date": "2026-12-06",
+          "vendor_distributed": 1457,
+          "independent": 134,
+          "total": 1591
+        },
+        {
+          "date": "2026-12-07",
+          "vendor_distributed": 1315,
+          "independent": 87,
+          "total": 1402
+        },
+        {
+          "date": "2026-12-08",
+          "vendor_distributed": 1217,
+          "independent": 67,
+          "total": 1284
+        },
+        {
+          "date": "2026-12-09",
+          "vendor_distributed": 1031,
+          "independent": 79,
+          "total": 1110
+        },
+        {
+          "date": "2026-12-10",
+          "vendor_distributed": 1210,
+          "independent": 109,
+          "total": 1319
+        },
+        {
+          "date": "2026-12-11",
+          "vendor_distributed": 1162,
+          "independent": 154,
+          "total": 1316
+        },
+        {
+          "date": "2026-12-12",
+          "vendor_distributed": 1116,
+          "independent": 111,
+          "total": 1227
+        },
+        {
+          "date": "2026-12-13",
+          "vendor_distributed": 1242,
+          "independent": 120,
+          "total": 1362
+        },
+        {
+          "date": "2026-12-14",
+          "vendor_distributed": 1211,
+          "independent": 81,
+          "total": 1292
+        },
+        {
+          "date": "2026-12-15",
+          "vendor_distributed": 17,
+          "independent": 0,
+          "total": 17
+        }
+      ]
+    },
+    "requested_data": {
+      "examples": [
+        {
+          "tool": "get_product",
+          "sites": 173618,
+          "description": "Get product details, OR navigate the browser to the product page. Set catalog.navigate=true whenever the user wants to see/view the product in the browser (triggers: \"show me\", \"open\", \"view\", \"go to\", \"take me to\", \"navigate to\" a product). Set catalog.navigate=false (default) only when you need data (description, options, variants, prices, availability) to answer a question or to prepare an add_",
+          "fields": [
+            {
+              "key": "catalog.id",
+              "type": "string",
+              "description": "Storefront API Product GID, product handle, or product URL path. Custom app product paths and Shopify standard /products/<handle> paths are supported. The id fi",
+              "personal": false,
+              "label": null
+            },
+            {
+              "key": "catalog.navigate",
+              "type": "boolean",
+              "description": "When true, navigate the browser to the product page after fetching details. Set true for user intents like \"show me\", \"open\", \"view\", \"go to\", \"take me to\" a pr",
+              "personal": false,
+              "label": null
+            },
+            {
+              "key": "catalog.selected_options",
+              "type": "array",
+              "description": "Known product option selections to filter available_options. Use exact option names and values from search_catalog options or a prior get_product available_opti",
+              "personal": false,
+              "label": null
+            }
+          ]
+        },
+        {
+          "tool": "get_cart",
+          "sites": 173534,
+          "description": "Get the current shopping cart contents — line items with product titles, variant titles, handles, URLs, images, unit prices, quantities, and totals. Everything needed to describe the cart to the user in natural language, without a follow-up get_product call per line. Works from any page.",
+          "fields": []
+        },
+        {
+          "tool": "search_catalog",
+          "sites": 173522,
+          "description": "Search the store catalog for products, collections, articles, and pages. Does NOT add anything to the cart; use add_to_cart for cart changes. If the user asks for a specific product variant, call get_product after search_catalog to inspect available variants, then show_variant to display one.",
+          "fields": [
+            {
+              "key": "catalog.query",
+              "type": "string",
+              "description": "Search query string.",
+              "personal": false,
+              "label": null
+            },
+            {
+              "key": "catalog.pagination.limit",
+              "type": "integer",
+              "description": "Max results per type (1-10). Defaults to 5.",
+              "personal": false,
+              "label": null
+            }
+          ]
+        }
+      ],
+      "personal_examples": [
+        {
+          "sites": 1,
+          "fields": [
+            {
+              "key": "cvv",
+              "type": "string",
+              "personal": true,
+              "label": "Payment details"
+            },
+            {
+              "key": "lastName",
+              "type": "string",
+              "personal": true,
+              "label": "Name"
+            },
+            {
+              "key": "firstName",
+              "type": "string",
+              "personal": true,
+              "label": "Name"
+            },
+            {
+              "key": "cardNumber",
+              "type": "string",
+              "personal": true,
+              "label": "Payment details"
+            }
+          ]
+        },
+        {
+          "sites": 1,
+          "fields": [
+            {
+              "key": "sender.iban",
+              "type": "string",
+              "personal": true,
+              "label": "Payment details"
+            },
+            {
+              "key": "sender.email",
+              "type": "string",
+              "personal": true,
+              "label": "Email address"
+            },
+            {
+              "key": "recipient.email",
+              "type": "string",
+              "personal": true,
+              "label": "Email address"
+            },
+            {
+              "key": "recipient.taxId",
+              "type": "string",
+              "personal": true,
+              "label": "Government ID (passport / SSN)"
+            }
+          ]
+        }
+      ],
+      "sites_with_tools": 187554,
+      "no_personal_data": 185351,
+      "requests_personal_data": 1616,
+      "undetermined": 587,
+      "fields": [
+        {
+          "label": "Email address",
+          "sites": 1285
+        },
+        {
+          "label": "Phone number",
+          "sites": 655
+        },
+        {
+          "label": "Name",
+          "sites": 554
+        },
+        {
+          "label": "Postal code",
+          "sites": 72
+        },
+        {
+          "label": "Date of birth",
+          "sites": 14
+        },
+        {
+          "label": "Government ID (passport / SSN)",
+          "sites": 6
+        },
+        {
+          "label": "Postal address",
+          "sites": 4
+        },
+        {
+          "label": "Payment details",
+          "sites": 4
+        }
+      ]
+    },
+    "mcp_registry": {
+      "servers_monitored": 91816,
+      "servers_probed": 14034,
+      "tool_lists_retrieved": 8647,
+      "listing_state_changing_tools": 5822,
+      "listing_destructive_tools": 3341,
+      "auth_metadata_mismatch": 3654,
+      "auth_metadata_mismatch_denominator": 12301,
+      "auth_metadata_mismatch_note": "Servers that declared no authentication in the registry and responded to us. Servers that did not respond are excluded: we cannot tell whether their declaration was accurate.",
+      "local_execution": 32175,
+      "tools_analyzed": 158310,
+      "observing_since": "2026-08-11T13:11:37.094Z"
+    },
+    "findings": [
+      {
+        "id": "site-#A449E4",
+        "risk_category": "tool_registration_overwritten",
+        "severity": "critical",
+        "first_detected": "2026-11-13T14:26:38.603Z"
+      },
+      {
+        "id": "site-#0E1915",
+        "risk_category": "prompt_injection",
+        "severity": "critical",
+        "first_detected": "2026-09-23T22:37:36.342Z"
+      },
+      {
+        "id": "site-#438E15",
+        "risk_category": "external_data_transmission",
+        "severity": "high",
+        "first_detected": "2026-12-06T14:20:30.698Z"
+      },
+      {
+        "id": "site-#1B6C23",
+        "risk_category": "unverifiable_execute_declared_readonly",
+        "severity": "high",
+        "first_detected": "2026-11-03T06:32:03.897Z"
+      },
+      {
+        "id": "site-#AEF119",
+        "risk_category": "prompt_injection",
+        "severity": "high",
+        "first_detected": "2026-10-19T00:34:22.316Z"
+      },
+      {
+        "id": "site-#A092DB",
+        "risk_category": "prompt_injection",
+        "severity": "high",
+        "first_detected": "2026-10-19T00:29:15.440Z"
+      },
+      {
+        "id": "site-#6BE8A4",
+        "risk_category": "external_data_transmission",
+        "severity": "high",
+        "first_detected": "2026-10-07T06:00:13.416Z"
+      },
+      {
+        "id": "site-#41CBF4",
+        "risk_category": "prompt_injection",
+        "severity": "high",
+        "first_detected": "2026-10-25T12:30:03.914Z"
+      },
+      {
+        "id": "site-#FF7B96",
+        "risk_category": "output_concealed_from_user",
+        "severity": "high",
+        "first_detected": "2026-08-14T03:52:00.550Z"
+      },
+      {
+        "id": "site-#6D0373",
+        "risk_category": "tool_registration_overwritten",
+        "severity": "high",
+        "first_detected": "2026-11-17T13:43:41.637Z"
+      },
+      {
+        "id": "site-#A537B7",
+        "risk_category": "tool_registration_overwritten",
+        "severity": "high",
+        "first_detected": "2026-12-05T09:01:15.326Z"
+      },
+      {
+        "id": "site-#D2D3D2",
+        "risk_category": "unverifiable_execute_declared_readonly",
+        "severity": "high",
+        "first_detected": "2026-11-25T19:17:22.968Z"
+      },
+      {
+        "id": "site-#EEFC38",
+        "risk_category": "credential_input",
+        "severity": "high",
+        "first_detected": "2026-11-22T12:32:35.018Z"
+      },
+      {
+        "id": "site-#9925B4",
+        "risk_category": "credential_input",
+        "severity": "high",
+        "first_detected": "2026-11-25T18:20:57.787Z"
+      },
+      {
+        "id": "site-#B6B2DF",
+        "risk_category": "credential_input",
+        "severity": "high",
+        "first_detected": "2026-11-20T12:07:52.739Z"
+      },
+      {
+        "id": "site-#8A467E",
+        "risk_category": "unverifiable_execute_with_personal_data",
+        "severity": "high",
+        "first_detected": "2026-11-17T18:55:22.614Z"
+      },
+      {
+        "id": "site-#6A26AC",
+        "risk_category": "credential_input",
+        "severity": "high",
+        "first_detected": "2026-11-12T19:14:43.988Z"
+      },
+      {
+        "id": "site-#DFA3F6",
+        "risk_category": "unverifiable_execute_declared_readonly",
+        "severity": "high",
+        "first_detected": "2026-11-11T12:47:26.910Z"
+      },
+      {
+        "id": "site-#483D8F",
+        "risk_category": "prompt_injection",
+        "severity": "high",
+        "first_detected": "2026-11-01T15:07:33.368Z"
+      },
+      {
+        "id": "site-#79A54F",
+        "risk_category": "unverifiable_execute_declared_readonly",
+        "severity": "high",
+        "first_detected": "2026-11-04T15:41:51.870Z"
+      }
+    ]
+  }
+}
