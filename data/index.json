@@ -10,8 +10,14 @@
   ],
   "series_begins": "2026-08-16",
   "series_note": "2026-08-15 was published while the methodology was still being changed. It is kept, unmodified, but excluded from comparisons. Use 2026-08-16 onwards as the baseline.",
-  "latest": "2026-12-22",
+  "latest": "2026-12-23",
   "snapshots": [
+    {
+      "date": "2026-12-23",
+      "url": "https://webmcpshield.com/data/2026-12-23.json",
+      "bytes": 39400,
+      "sha256": "133dbde90ec61a3482f0df359e7944488632f26d96ff436c585e6daefdfb19d7"
+    },
     {
       "date": "2026-12-22",
       "url": "https://webmcpshield.com/data/2026-12-22.json",
